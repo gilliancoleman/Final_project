@@ -1,0 +1,2 @@
+quarto create-project thesis-website --type website
+cd thesis-website

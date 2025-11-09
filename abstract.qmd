@@ -1,0 +1,11 @@
+---
+title: "Abstract"
+---
+
+Coral reefs globally are facing unprecedented stress due to rising sea surface temperatures, leading to widespread bleaching and mortality. The symbiotic relationship between scleractinian corals and dinoflagellates of the family Symbiodiniaceae is critical for coral survival, growth, and reproduction. Shifts in symbiont communities toward more thermally tolerant clades, such as Clade D, enhance survival during thermal stress events. However, this could introduce energetic trade-offs impacting coral reproductive success. We investigated how differing Symbiodinium strains influence coral reproduction and spawning success, with a particular focus on potential trade-offs between thermal tolerance and reproductive capacity. Using Orbicella franksi and Porites astreoides species from shallow and mesophotic reefs in the U.S. Virgin Islands, this study combined molecular symbiont identification, histological analysis of gametogenesis, and spawning observations. By examining colonies that resisted bleaching during recent mass thermal stress events, we determined whether colonies that show visual tolerance to bleaching exhibit differing reproductive output and if shifts to thermally tolerant symbionts are a driving factor. Findings from this study will improve our understanding of coral resilience mechanisms and inform conservation strategies as reefs continue to face intensifying climate-driven stressors.
+
+
+Key findings:
+-fill this in when i have some 
+
+

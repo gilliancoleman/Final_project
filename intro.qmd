@@ -1,0 +1,23 @@
+---
+title: "Introduction"
+---
+
+Coral reproduction is a critical process maintaining reef resilience.
+However, environmental stressors like bleaching and warming events have disrupted these cycles.
+
+P1- Global Reef Decline
+Coral reefs have faced numerous challenges over the last several decades, including increased nutrients, sedimentation, loss of herbivores, bleaching, and disease (Gardner et al. 2005; Smith et al. 2006). A combination of these impacts has already caused a drastic decrease in total coral cover globally (Eddy et al 2021). Gardner et al 2003 documented a significant, region-wide decline of corals in the Caribbean with average scleractinian coral cover decreasing by 80%, dropping from approximately 50% to just 10% of total coral cover in three decades. High coral mortality in the Caribbean has been linked to natural events like hurricanes, Diadema antillarium die-off, and extreme temperature fluctuations, as well as human-related factors such as increased urbanization (Sebens 1994). This region-wide decline in coral cover is leading to a more algal-dominated state, which could have severe ecological impacts on the future of reefs. Reefs may enter a negative feedback loop as algae continue to outcompete corals, leading to a loss in biodiversity, recruitment failure, loss of tourism, declines in fish populations, and reduced storm protection (McManus & Polsenburg 2004). Reefs are currently in a state of fast degradation, largely driven by increasing temperatures and the frequency of thermal anomaly stress events. Survival of corals and coral reefs may be dependent on the rapid evolution of thermal tolerance, either by corals or symbiont hosts. 
+
+P2- Role of Symbiosis and Trade-offs
+A core determinant of a coral’s response to thermal stress lies in their obligate symbiosis with a dinoflagellate algae in the family Symbiodiniaceae (LaJeunesse 2018). Symbiont communities have differing thermal tolerances, and corals hosting more tolerant clades often survive bleaching events at a more successful rate, deeming them more resilient (Baker et al. 2004). However, this resilience typically comes at a cost: colonies hosting predominantly thermally tolerant symbionts exhibit slower growth rates and reduced photosynthetic efficiency, with potential downstream effects on reproduction (Little et al. 2004; Berkelmans & van Oppen 2006). Reproduction is essential for the persistence and recovery of coral populations; therefore, the trade-off between symbiont-mediated thermal tolerance and reproductive output represents a critical yet understudied aspect of coral ecology. 
+
+
+P3- Knowledge Gaps 
+Mesophotic coral ecosystems (MCEs; 30-150m depth) have been proposed as potential refugia from climate-driven bleaching due to their reduced exposure to thermal stress and reliance on heterotrophic feeding (Smith et al. 2016; Rocha et al. 2018). However, MCEs remain poorly understood, particularly in terms of reproduction and symbiont community dynamics. Some evidence suggests that MCEs may harbor different strains of symbionts (SOURCE?), it is unclear whether these associations enhance colony resilience without compromising reproductive capacity. Given the ecological importance of reproduction, evaluating how depth 
+and symbiont composition interact to shape reproductive output under stress is essential to assessing the long-term sustainability of coral populations. 
+
+P4- Aim of the Study
+Here, we investigate the relationship between thermal resilience, symbiont composition, and reproduction in Orbicella franksi and Porites astreoides across a shallow and mesophotic reef in the U.S. Virgin Islands. Specifically, we test whether a shift in symbiont clade towards more thermally tolerant clades enhances coral survival under heat stress at the expense of reproductive performance. Linking depth, symbiont identity, and reproductive investment provides new insight into the potential for more resilient colonies to contribute to reef resilience in an era of increasing thermal anomalies. 
+
+
+

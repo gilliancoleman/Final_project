@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "methods.html",
+    "href": "methods.html",
+    "title": "Methods",
+    "section": "",
+    "text": "Study sites were chosen after multiple steps using long-term monitoring data from the Territorial Coral Reef Monitoring Program (TCRMP). Sites were first narrowed down based on coral health survey data to identify sites with high enough coral cover of the target species: Orbicella franksi and Porites astreoides. From this, Flat Cay and Grammanik Bank looked to have a relatively high number of monitored colonies with varying fates during the 2023-2024 bleaching years. TCRMP benthic video transects were reviewed for both of these sites, and the number of bleached and unbleached target species colonies was quantified. Post-bleaching videos following the 2024 mass bleaching event were also viewed to ensure the survival of bleached colonies."
+  },
+  {
+    "objectID": "intro.html",
+    "href": "intro.html",
+    "title": "Introduction",
+    "section": "",
+    "text": "Coral reproduction is a critical process maintaining reef resilience. However, environmental stressors like bleaching and warming events have disrupted these cycles.\nP1- Global Reef Decline Coral reefs have faced numerous challenges over the last several decades, including increased nutrients, sedimentation, loss of herbivores, bleaching, and disease (Gardner et al. 2005; Smith et al. 2006). A combination of these impacts has already caused a drastic decrease in total coral cover globally (Eddy et al 2021). Gardner et al 2003 documented a significant, region-wide decline of corals in the Caribbean with average scleractinian coral cover decreasing by 80%, dropping from approximately 50% to just 10% of total coral cover in three decades. High coral mortality in the Caribbean has been linked to natural events like hurricanes, Diadema antillarium die-off, and extreme temperature fluctuations, as well as human-related factors such as increased urbanization (Sebens 1994). This region-wide decline in coral cover is leading to a more algal-dominated state, which could have severe ecological impacts on the future of reefs. Reefs may enter a negative feedback loop as algae continue to outcompete corals, leading to a loss in biodiversity, recruitment failure, loss of tourism, declines in fish populations, and reduced storm protection (McManus & Polsenburg 2004). Reefs are currently in a state of fast degradation, largely driven by increasing temperatures and the frequency of thermal anomaly stress events. Survival of corals and coral reefs may be dependent on the rapid evolution of thermal tolerance, either by corals or symbiont hosts.\nP2- Role of Symbiosis and Trade-offs A core determinant of a coral’s response to thermal stress lies in their obligate symbiosis with a dinoflagellate algae in the family Symbiodiniaceae (LaJeunesse 2018). Symbiont communities have differing thermal tolerances, and corals hosting more tolerant clades often survive bleaching events at a more successful rate, deeming them more resilient (Baker et al. 2004). However, this resilience typically comes at a cost: colonies hosting predominantly thermally tolerant symbionts exhibit slower growth rates and reduced photosynthetic efficiency, with potential downstream effects on reproduction (Little et al. 2004; Berkelmans & van Oppen 2006). Reproduction is essential for the persistence and recovery of coral populations; therefore, the trade-off between symbiont-mediated thermal tolerance and reproductive output represents a critical yet understudied aspect of coral ecology.\nP3- Knowledge Gaps Mesophotic coral ecosystems (MCEs; 30-150m depth) have been proposed as potential refugia from climate-driven bleaching due to their reduced exposure to thermal stress and reliance on heterotrophic feeding (Smith et al. 2016; Rocha et al. 2018). However, MCEs remain poorly understood, particularly in terms of reproduction and symbiont community dynamics. Some evidence suggests that MCEs may harbor different strains of symbionts (SOURCE?), it is unclear whether these associations enhance colony resilience without compromising reproductive capacity. Given the ecological importance of reproduction, evaluating how depth and symbiont composition interact to shape reproductive output under stress is essential to assessing the long-term sustainability of coral populations.\nP4- Aim of the Study Here, we investigate the relationship between thermal resilience, symbiont composition, and reproduction in Orbicella franksi and Porites astreoides across a shallow and mesophotic reef in the U.S. Virgin Islands. Specifically, we test whether a shift in symbiont clade towards more thermally tolerant clades enhances coral survival under heat stress at the expense of reproductive performance. Linking depth, symbiont identity, and reproductive investment provides new insight into the potential for more resilient colonies to contribute to reef resilience in an era of increasing thermal anomalies."
+  },
+  {
+    "objectID": "thesis_website.html",
+    "href": "thesis_website.html",
+    "title": "Gillian Coleman Thesis",
+    "section": "",
+    "text": "quarto create-project thesis-website –type website cd thesis-website"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Unraveling Resilience: The Influence of Thermal Stress and Symbiont Strain Variation on Coral Reproduction and Spawning Success",
+    "section": "",
+    "text": "This website showcases my Master’s thesis research on coral reproduction, spawning and reef ecology at Flat Cay and Grammanik Bank."
+  },
+  {
+    "objectID": "methods.html#site-selection",
+    "href": "methods.html#site-selection",
+    "title": "Methods",
+    "section": "",
+    "text": "Study sites were chosen after multiple steps using long-term monitoring data from the Territorial Coral Reef Monitoring Program (TCRMP). Sites were first narrowed down based on coral health survey data to identify sites with high enough coral cover of the target species: Orbicella franksi and Porites astreoides. From this, Flat Cay and Grammanik Bank looked to have a relatively high number of monitored colonies with varying fates during the 2023-2024 bleaching years. TCRMP benthic video transects were reviewed for both of these sites, and the number of bleached and unbleached target species colonies was quantified. Post-bleaching videos following the 2024 mass bleaching event were also viewed to ensure the survival of bleached colonies."
+  },
+  {
+    "objectID": "methods.html#individual-colony-selection",
+    "href": "methods.html#individual-colony-selection",
+    "title": "Methods",
+    "section": "Individual Colony Selection",
+    "text": "Individual Colony Selection\nWithin each site selected, target colonies of Orbicella franksi (O. franksi) and Porites astreoides (P. astreoides) were selected. Because these colonies have been monitored using transects and not individual colony tags, site maps were created, marking the relative position and fate of potential colonies along with photographs extracted from the TCRMP videos. The intended sampling design was to collect from five bleached and five unbleached colonies per species per site. However, due to time limitations, multiple divers collecting at Grammanik Bank, and then the subsequent time needed to verify which colonies were sampled from, there were slight imbalances in the number of colonies sampled. At Grammanik Bank, sampling included 6 unbleached and 4 bleached O. franksi, and two unbleached and two bleached P. astreoides. At Flat Cay, the full target sample size for O. franksi was sampled, and six unbleached and five bleached P. astreoides were sampled. The colony-level mapping and photographic documentation ensured clear identification of individual colonies despite the absence of permanent tags."
+  },
+  {
+    "objectID": "methods.html#sample-collection-and-processing",
+    "href": "methods.html#sample-collection-and-processing",
+    "title": "Methods",
+    "section": "Sample Collection and Processing",
+    "text": "Sample Collection and Processing\nCoral tissue samples were collected from selected colonie by divers on SCUBA. Using a hammer and chisel, an approximately 4x4 cm fragment was removed. Each fragment was placed in an individual Whirk-Pak ® bag and stored in a bucket of seawater kept shaded on the boat with regular water changes for transport back to the University of the Virgin Islands Marine Science Center.\nEach fragment was subsampled and preserved for three different analyses. A small piece was clipped from each fragment using bone cutters, and all algae were removed. This fragment was placed into a labeled 15ml Falcon tube with 90% ethanol. The remaining fragment was split into two equal portions. One fragment was fixed in a 1:4 Z-fix to seawater solution for 24 hours, rinsed in seawater for an additional 24 hours, and then transferred to 70% ethanol for long-term storage and shipping to Nova Southeastern University for histological processing. The second portion was frozen at -80°C for later lipid analysis."
+  },
+  {
+    "objectID": "methods.html#histo-processing",
+    "href": "methods.html#histo-processing",
+    "title": "Methods",
+    "section": "Histo processing",
+    "text": "Histo processing\nfill this in when i have it"
+  },
+  {
+    "objectID": "methods.html#lipid-processing",
+    "href": "methods.html#lipid-processing",
+    "title": "Methods",
+    "section": "Lipid processing",
+    "text": "Lipid processing\nfill this in when i have it"
+  },
+  {
+    "objectID": "methods.html#symbiont-processing",
+    "href": "methods.html#symbiont-processing",
+    "title": "Methods",
+    "section": "Symbiont processing",
+    "text": "Symbiont processing\nfill this in when i have it"
+  },
+  {
+    "objectID": "methods.html#spawning-observations-at-shallow-site",
+    "href": "methods.html#spawning-observations-at-shallow-site",
+    "title": "Methods",
+    "section": "Spawning Observations at Shallow Site",
+    "text": "Spawning Observations at Shallow Site\nColonies sampled at Flat Cay were also observed during their spawning windows. The original goal was to cross-fertilize gametes (unbleached x bleached, bleached x bleached, and unbleached x unbleached). However, only two tagged colonies were observed spawning, both of which were unbleached, preventing the planned experimental crosses. We still had a successful spawning season and were able to take lipid samples of gametes from a batch fertilization of thirteen Orbicella franksi colonies. Because eleven of these colonies were untagged, the resulting batch fertilization and associated lipid analyses were conducted outside the formal scope of this thesis project.\nSpawning observations were conducted nightly from September 12, 2025, to September 15th, 2025 (5 - 8 days post full moon). Colonies were monitored from approximately 19:30-22:00 each night, with spawning starting at 20:32 on September 14th, 2025. Collection nets with 50ml Falcon tubes were deployed on tagged colonies at 19:30. The primary spawning event occurred on September 14th, 2025, when thirteen colonies released gamete bundles beginning at 20:32. Falcon tubes with gamete bundles were secured and brought back to the boat. In order to avoid breaking up the gamete bundles inside the Falcon tubes and subsequent attempts to self-fertilize, after approximately 45 minutes of spawning, we began to batch fertilize in a five-gallon bucket. The gametes were allowed to fertilize for approximately one hour before the sperm were rinsed. Sperm was rinsed by placing some of the batch fertilization into a fat separator and rinsing until an appropriate concentration was reached.\nSubsamples were also taken and preserved for lipid analysis. This was done to characterize Flat Cay lipid content as a whole rather than individual colonies. One drop of water from the batch fertilization was placed onto a hemocytometer and imaged in order to determine egg density. This sample was then placed into a glass vial, wrapped in aluminum foil, and placed in -20°C freezer. The sample was kept here before being transported to the University of Alabama at Birmingham for further analysis."
+  },
+  {
+    "objectID": "methods.html#spawning-observations-at-deep-site",
+    "href": "methods.html#spawning-observations-at-deep-site",
+    "title": "Methods",
+    "section": "Spawning Observations at Deep Site",
+    "text": "Spawning Observations at Deep Site\nIn addition to the shallow site monitoring at Flat Cay, spawning activity was also observed at Grammanik Bank to compare reproductive timing and success across depth. Seven KiloCam V3 cameras were deployed to monitor colonies during the same spawning window (September 12-15, 2025). Each camera was programmed following established KiloCam deployment protocols (CITE) with modifications to the time window. Cameras were set to take four photos every ninety seconds within the spawning window. Of the seven cameras deployed, one successfully recorded the spawning of an unbleached colony. The remaining cameras experienced technical issues: three ceased prematurely due to battery failure, one was displaced after deployment, and two were positioned with the target colony outside of the camera’s frame. Although limited, the successful observation provided evidence of reproductive activity at depth during the same period as the shallow event, with spawning occurring at 20:32? (CHECK TIME).\n\n\nVideo\nTimelapse at GMK"
+  },
+  {
+    "objectID": "stats.html",
+    "href": "stats.html",
+    "title": "Statistical Methods",
+    "section": "",
+    "text": "fill this in when i know it"
+  },
+  {
+    "objectID": "results.html",
+    "href": "results.html",
+    "title": "Results",
+    "section": "",
+    "text": "fill this in when i know it\n\n\n\nOocyte Diameter\n\n\n\n\n\nSperm Stages\n\n\nThese are both real data from another project because I don’t have data for my thesis yet"
+  },
+  {
+    "objectID": "abstract.html",
+    "href": "abstract.html",
+    "title": "Abstract",
+    "section": "",
+    "text": "Coral reefs globally are facing unprecedented stress due to rising sea surface temperatures, leading to widespread bleaching and mortality. The symbiotic relationship between scleractinian corals and dinoflagellates of the family Symbiodiniaceae is critical for coral survival, growth, and reproduction. Shifts in symbiont communities toward more thermally tolerant clades, such as Clade D, enhance survival during thermal stress events. However, this could introduce energetic trade-offs impacting coral reproductive success. We investigated how differing Symbiodinium strains influence coral reproduction and spawning success, with a particular focus on potential trade-offs between thermal tolerance and reproductive capacity. Using Orbicella franksi and Porites astreoides species from shallow and mesophotic reefs in the U.S. Virgin Islands, this study combined molecular symbiont identification, histological analysis of gametogenesis, and spawning observations. By examining colonies that resisted bleaching during recent mass thermal stress events, we determined whether colonies that show visual tolerance to bleaching exhibit differing reproductive output and if shifts to thermally tolerant symbionts are a driving factor. Findings from this study will improve our understanding of coral resilience mechanisms and inform conservation strategies as reefs continue to face intensifying climate-driven stressors.\nKey findings: -fill this in when i have some"
+  },
+  {
+    "objectID": "discussion.html",
+    "href": "discussion.html",
+    "title": "Discussion",
+    "section": "",
+    "text": "fill this in when i know it"
+  }
+]

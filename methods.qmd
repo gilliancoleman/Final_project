@@ -1,0 +1,51 @@
+---
+title: "Methods"
+---
+
+## Site Selection
+
+Study sites were chosen after multiple steps using long-term monitoring data from the Territorial Coral Reef Monitoring Program (TCRMP). Sites were first narrowed down based on coral health survey data to identify sites with high enough coral cover of the target species: Orbicella franksi and Porites astreoides. From this, Flat Cay and Grammanik Bank looked to have a relatively high number of monitored colonies with varying fates during the 2023-2024 bleaching years. TCRMP benthic video transects were reviewed for both of these sites, and the number of bleached and unbleached target species colonies was quantified. Post-bleaching videos following the 2024 mass bleaching event were also viewed to ensure the survival of bleached colonies. 
+
+## Individual Colony Selection
+
+Within each site selected, target colonies of Orbicella franksi (O. franksi) and Porites astreoides (P. astreoides) were selected. Because these colonies have been monitored using transects and not individual colony tags, site maps were created, marking the relative position and fate of potential colonies along with photographs extracted from the TCRMP videos. The intended sampling design was to collect from five bleached and five unbleached colonies per species per site. However, due to time limitations, multiple divers collecting at Grammanik Bank, and then the subsequent time needed to verify which colonies were sampled from, there were slight imbalances in the number of colonies sampled. At Grammanik Bank, sampling included 6 unbleached and 4 bleached O. franksi, and two unbleached and two bleached P. astreoides. At Flat Cay, the full target sample size for O. franksi was sampled, and six unbleached and five bleached P. astreoides were sampled. The colony-level mapping and photographic documentation ensured clear identification of individual colonies despite the absence of permanent tags. 
+
+## Sample Collection and Processing
+
+Coral tissue samples were collected from selected colonie by divers on SCUBA. Using a hammer and chisel, an approximately 4x4 cm fragment was removed. Each fragment was placed in an individual Whirk-Pak ® bag and stored in a bucket of seawater kept shaded on the boat with regular water changes for transport back to the University of the Virgin Islands Marine Science Center. 
+
+Each fragment was subsampled and preserved for three different analyses. A small piece was clipped from each fragment using bone cutters, and all algae were removed. This fragment was placed into a labeled 15ml Falcon tube with 90% ethanol. The remaining fragment was split into two equal portions. One fragment was fixed in a 1:4 Z-fix to seawater solution for 24 hours, rinsed in seawater for an additional 24 hours, and then transferred to 70% ethanol for long-term storage and shipping to Nova Southeastern University for histological processing. The second portion was frozen at -80°C for later lipid analysis. 
+
+
+
+
+
+## Histo processing 
+
+fill this in when i have it 
+
+## Lipid processing 
+
+fill this in when i have it 
+
+## Symbiont processing 
+
+fill this in when i have it 
+
+
+
+## Spawning Observations at Shallow Site
+
+Colonies sampled at Flat Cay were also observed during their spawning windows. The original goal was to cross-fertilize gametes (unbleached x bleached, bleached x bleached, and unbleached x unbleached). However, only two tagged colonies were observed spawning, both of which were unbleached, preventing the planned experimental crosses. We still had a successful spawning season and were able to take lipid samples of gametes from a batch fertilization of thirteen Orbicella franksi colonies. Because eleven of these colonies were untagged, the resulting batch fertilization and associated lipid analyses were conducted outside the formal scope of this thesis project. 
+
+Spawning observations were conducted nightly from September 12, 2025, to September 15th, 2025 (5 - 8 days post full moon). Colonies were monitored from approximately 19:30-22:00 each night, with spawning starting at 20:32 on September 14th, 2025. Collection nets with 50ml Falcon tubes were deployed on tagged colonies at 19:30. The primary spawning event occurred on September 14th, 2025, when thirteen colonies released gamete bundles beginning at 20:32. Falcon tubes with gamete bundles were secured and brought back to the boat. In order to avoid breaking up the gamete bundles inside the Falcon tubes and subsequent attempts to self-fertilize, after approximately 45 minutes of spawning, we began to batch fertilize in a five-gallon bucket. The gametes were allowed to fertilize for approximately one hour before the sperm were rinsed. Sperm was rinsed by placing some of the batch fertilization into a fat separator and rinsing until an appropriate concentration was reached. 
+
+Subsamples were also taken and preserved for lipid analysis. This was done to characterize Flat Cay lipid content as a whole rather than individual colonies. One drop of water from the batch fertilization was placed onto a hemocytometer and imaged in order to determine egg density. This sample was then placed into a glass vial, wrapped in aluminum foil, and placed in -20°C freezer. The sample was kept here before being transported to the University of Alabama at Birmingham for further analysis. 
+
+
+## Spawning Observations at Deep Site
+
+In addition to the shallow site monitoring at Flat Cay, spawning activity was also observed at Grammanik Bank to compare reproductive timing and success across depth. Seven KiloCam V3 cameras were deployed to monitor colonies during the same spawning window (September 12-15, 2025). Each camera was programmed following established KiloCam deployment protocols (CITE) with modifications to the time window. Cameras were set to take four photos every ninety seconds within the spawning window. Of the seven cameras deployed, one successfully recorded the spawning of an unbleached colony. The remaining cameras experienced technical issues: three ceased prematurely due to battery failure, one was displaced after deployment, and two were positioned with the target colony outside of the camera's frame. Although limited, the successful observation provided evidence of reproductive activity at depth during the same period as the shallow event, with spawning occurring at 20:32? (CHECK TIME). 
+
+![Timelapse at GMK](images/timelapse.mp4)
+

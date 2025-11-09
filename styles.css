@@ -1,0 +1,79 @@
+/* -------------------------
+   Navbar styling
+------------------------- */
+
+/* Change navbar background to ocean teal */
+.navbar {
+  background-color: #FF9999 !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Navbar link text color */
+.navbar a {
+  color: #ffffff !important;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Navbar link hover color */
+.navbar a:hover {
+  color: #ffcc00 !important; /* coral yellow */
+  transition: color 0.3s ease;
+}
+
+/* Active tab highlight */
+.navbar .active a {
+  color: #ffcc00 !important;
+  font-weight: bold;
+}
+
+/* Optional: make navbar slightly transparent */
+.navbar {
+  background-color: rgb(0, 102, 204) !important;
+}
+
+/* -------------------------
+   Headings styling
+------------------------- */
+
+h1 {
+  color: #003366; /* deep ocean blue */
+  font-family: "Georgia", serif;
+}
+
+h2 {
+  color: #E47480; /* ocean teal */
+}
+
+h3 {
+  color: #ffcc00; /* lighter teal */
+}
+
+/* -------------------------
+   Body text styling
+------------------------- */
+
+body {
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+  background-color: #f5f5f5;
+  color: #222222;
+}
+
+/* -------------------------
+   Images styling
+------------------------- */
+
+/* Make profile images circular */
+img.profile {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 200px;
+  border-radius: 50%;
+}
+
+/* Figures: add subtle shadow */
+figure img {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}

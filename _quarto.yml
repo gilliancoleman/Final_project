@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Gillian Coleman Thesis"
+  navbar:
+    background: primary
+    left:
+      - text: "Abstract"
+        href: index.qmd
+      - text: "Introduction"
+        href: intro.qmd
+      - text: "Methods"
+        href: methods.qmd
+      - text: "Statistical Methods"
+        href: methods.qmd
+      - text: "Results"
+        href: results.qmd
+      - text: "Discussion"
+        href: discussion.qmd
+  page-footer:
+    left: "© 2025 Gillian Coleman"
+    right: "University of the Virgin Islands"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-location: left
